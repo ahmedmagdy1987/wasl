@@ -1,0 +1,23 @@
+{
+  "name": "@ahmedmagdy1987/wasl",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rewrite one Arabic word into another while every letter keeps its joined form.",
+  "license": "MIT",
+  "author": "Ahmed Magdy",
+  "repository": "github:ahmedmagdy1987/wasl",
+  "homepage": "https://ahmedmagdy1987.github.io/wasl/",
+  "type": "module",
+  "exports": "./src/wasl.js",
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test \"test/unit/*.test.js\"",
+    "test:browser": "node --test \"test/browser/*.test.js\"",
+    "calt": "node scripts/calt.mjs",
+    "types": "tsc"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2"
+  }
+}

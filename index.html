@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wasl: animate Arabic words without breaking them</title>
+<meta name="description" content="A small, dependency-free library that rewrites one Arabic word into another while every letter keeps its joined shape.">
+<meta property="og:title" content="wasl: animate Arabic words without breaking them">
+<meta property="og:image" content="https://ahmedmagdy1987.github.io/wasl/preview.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0f1e" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 11h14' stroke='%231f4fc4' stroke-width='3'/%3E%3Ccircle cx='8' cy='4' r='2' fill='%231f4fc4'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/readex-pro-arabic-160-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="demo.css">
+<script type="module" src="demo.js"></script>
+</head>
+<body>
+<header>
+  <h1>wasl <span lang="ar" dir="rtl">وصل</span></h1>
+  <a href="https://github.com/ahmedmagdy1987/wasl">Source and notes</a>
+</header>
+<main>
+  <section class="stage" aria-labelledby="root">
+    <p class="word" lang="ar" dir="rtl" id="hero">كتاب</p>
+    <p id="gloss">book</p>
+    <p id="root" class="lede">Arabic grows words from a root. These all come from k-t-b, writing. Each one is rewritten into the next, and every letter arrives in the form it will keep.</p>
+    <button type="button" id="pause">Pause</button>
+  </section>
+
+  <section aria-labelledby="why">
+    <h2 id="why">The same word, three ways</h2>
+    <div class="rows" id="rows">
+      <div class="row">
+        <p class="sample" lang="ar" dir="rtl" data-how="split" role="img" aria-label="مستشفى"></p>
+        <div><h3>One box per letter</h3><p>The usual text-splitting trick. Each letter is shaped alone, so the word falls apart.</p></div>
+      </div>
+      <div class="row">
+        <p class="sample" lang="ar" dir="rtl" data-how="plain" role="img" aria-label="مستشفى"></p>
+        <div><h3>Plain typewriter</h3><p>The joins survive, but most letters first appear as an ending, then change when the next one lands.</p></div>
+      </div>
+      <div class="row">
+        <p class="sample" lang="ar" dir="rtl" data-how="wasl"></p>
+        <div><h3>wasl</h3><p>Each letter arrives already joined to one that is still to come.</p></div>
+      </div>
+    </div>
+    <button type="button" id="replay">Write them again</button>
+  </section>
+
+  <section aria-labelledby="try">
+    <h2 id="try">Try your own</h2>
+    <form id="own">
+      <label>From <input name="from" lang="ar" dir="auto" value="تصميم" autocomplete="off"></label>
+      <label>To <input name="to" lang="ar" dir="auto" value="تصاميم" autocomplete="off"></label>
+      <button type="submit">Rewrite</button>
+    </form>
+    <p class="word small" lang="ar" dir="rtl" id="ownWord">تصميم</p>
+  </section>
+</main>
+</body>
+</html>

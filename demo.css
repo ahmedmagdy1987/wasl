@@ -1,0 +1,35 @@
+@font-face { font-family: Readex; src: url(fonts/readex-pro-arabic-160-700.woff2) format("woff2"); font-weight: 160 700; font-display: block;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: Readex; src: url(fonts/readex-pro-latin-160-700.woff2) format("woff2"); font-weight: 160 700; font-display: swap;
+  unicode-range: U+0000-00FF, U+2010-2027; }
+:root { color-scheme: light dark; --bg: #fff; --ink: #0e1630; --dim: #4c587a; --line: #d5dcee; --glaze: #1f4fc4; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0a0f1e; --ink: #edf1fc; --dim: #a5b1d1; --line: #27314f; --glaze: #8fb1ff; } }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--ink); font: 350 1.0625rem/1.6 Readex, system-ui, sans-serif; }
+header, main { width: min(100% - 2.5rem, 62rem); margin-inline: auto; }
+header { display: flex; justify-content: space-between; align-items: baseline; padding-block: 1.5rem; }
+h1 { font-size: 1.25rem; font-weight: 600; }
+h1 span { color: var(--glaze); font-weight: 500; margin-inline-start: .35rem; }
+h2 { font-size: 1.625rem; font-weight: 500; line-height: 1.25; margin-bottom: 1.25rem; }
+h3 { font-size: 1.0625rem; font-weight: 600; }
+a { color: var(--glaze); text-underline-offset: .2em; }
+section { padding-block: 3rem; border-top: 1px solid var(--line); }
+.word { font-weight: 400; font-size: clamp(5rem, 21vw, 13rem); line-height: 1.55; min-height: 1.55em; white-space: nowrap; }
+.word.small { font-size: clamp(3.5rem, 12vw, 7rem); margin-top: 1rem; }
+.stage { padding-top: 1rem; }
+#gloss { color: var(--glaze); font-size: 1.25rem; min-height: 1.6em; }
+.lede { max-width: 36rem; margin-block: .75rem 1.25rem; text-wrap: pretty; }
+.row { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2rem; align-items: center; padding-block: .75rem; }
+.row + .row { border-top: 1px solid var(--line); }
+.row p { color: var(--dim); max-width: 30rem; text-wrap: pretty; }
+.row .sample { color: var(--ink); font-size: clamp(2.5rem, 8vw, 5rem); line-height: 1.6; min-height: 1.6em; white-space: nowrap; }
+.sample span.letter { display: inline-block; }
+#replay { margin-top: 1.25rem; }
+form { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; }
+label { display: grid; gap: .3rem; color: var(--dim); font-size: .9375rem; }
+input, button { font: inherit; color: var(--ink); min-height: 2.75rem; border-radius: 4px; }
+input { font-size: 1.25rem; width: 13rem; max-width: 100%; padding: .3rem .75rem; background: transparent; border: 1px solid var(--dim); }
+button { padding: .4rem 1.1rem; background: transparent; border: 1px solid var(--glaze); color: var(--glaze); cursor: pointer; }
+button:hover { background: var(--glaze); color: var(--bg); }
+:focus-visible { outline: 2px solid var(--glaze); outline-offset: 3px; }
+@media (max-width: 40rem) { .row { grid-template-columns: minmax(0, 1fr); gap: .25rem; } }
