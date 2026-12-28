@@ -2,7 +2,7 @@
 
 Rewrite one Arabic word into another on screen, without breaking the joins between its letters. *Wasl* is Arabic for joining.
 
-**[Live demo](https://ahmedmagdy1987.github.io/wasl/)** · one file · no dependencies · 2.5 kB gzipped, comments included
+**[Live demo](https://ahmedmagdy1987.github.io/wasl/)** · one file · no dependencies · 2.6 kB gzipped, comments included
 
 [![The same Arabic word animated three ways. Split into boxes, its letters come apart; typed plainly, they join late; with wasl, they join from the start.](preview.png)](https://ahmedmagdy1987.github.io/wasl/)
 
@@ -32,7 +32,7 @@ It backs up to the part the two words share, then writes the rest. While a lette
 
 ## API
 
-| | |
+| Call | What it does |
 | --- | --- |
 | `wasl(el, { interval })` | takes over an element's text; `interval` is ms per step, 90 by default |
 | `.to(word)` | resolves `true` when written, `false` if interrupted |
